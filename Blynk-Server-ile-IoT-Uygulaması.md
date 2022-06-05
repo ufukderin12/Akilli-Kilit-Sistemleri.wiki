@@ -31,7 +31,7 @@ Kapının sabit kısmında duran reed röle ve kapı üzerindeki hareketli mıkn
 ![Reed Switch](https://github.com/ufukderin12/Akilli-Kilit-Sistemleri/blob/main/rr.PNG)
 
  # Source Code
-Sistemin kontrolünü sağlaya Python Koduna ulaşmak için linke tıklayabilirsiniz >> [Source Code](https://github.com/ufukderin12/Akilli-Kilit-Sistemleri/blob/main/door1.py) <br/>
+Sistemin kontrolünü sağlayan Python Koduna ulaşmak için linke tıklayabilirsiniz >> [Source Code](https://github.com/ufukderin12/Akilli-Kilit-Sistemleri/blob/main/door1.py) <br/>
 
 Teşekkürler.
 
