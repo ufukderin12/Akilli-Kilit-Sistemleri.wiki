@@ -30,6 +30,10 @@ Kapının sabit kısmında duran reed röle ve kapı üzerindeki hareketli mıkn
 
 ![Reed Switch](https://github.com/ufukderin12/Akilli-Kilit-Sistemleri/blob/main/rr.PNG)
 
+ # Blynk Ekran Görüntüleri
+![Blynk Kapı Açıldı](https://github.com/ufukderin12/Akilli-Kilit-Sistemleri/blob/main/WhatsApp%20Image%202022-05-19%20at%2017.40.40%20(2).jpeg)
+![Blynk Kapı Kapandı](https://github.com/ufukderin12/Akilli-Kilit-Sistemleri/blob/main/WhatsApp%20Image%202022-05-19%20at%2017.40.41.jpeg)
+
  # Source Code
 Sistemin kontrolünü sağlayan Python Koduna ulaşmak için linke tıklayabilirsiniz >> [Source Code](https://github.com/ufukderin12/Akilli-Kilit-Sistemleri/blob/main/door1.py) <br/>
 
