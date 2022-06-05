@@ -1,5 +1,5 @@
-# Akilli Kilit Sistemleri
- Blynk Server ile IoT Uygulaması
+ # Akilli Kilit Sistemleri
+Kapı kilitleri tarih boyunca insanların güvenliğini sağlayan sistemlerdir. Akıllı kapı kilitleri sayesinde güvenlikle beraber konfor da sağlanması amaçlanmıştır. Akıllı ev öğelerinin bazıları akıllı kapı ve akıllı kilit olarak sunulmuştur. Dünyada akıllı kilit sistemleri konusunda geliştirme projeleri devam etmektedir fakat yüksek kullanım sayısına erişememiştir. <br/> Düşük maliyetli ve güvenlik ihtiyaçları gözetilerek geliştirilmiş, pratik olarak uygulanabilir bir çalışmadır.
 # Blynk Server Kurulumu
  Blynk, IOT sistemler için tasarlanmış bir programdır. Bu programla donanımlarınızı uzaktan kontrol edebilir, sensör verileri alabilir, veri depolayabilir, bu verileri    görselleştirebilir ve bunun gibi birçok şeyi yapabilirsiniz.
  
